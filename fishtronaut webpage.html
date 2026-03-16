@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Fishtronaut, Qubo, TV Series">
+    <meta name="keyword" content="fish, tv show, educational">
+    <meta name="author" content="Shaan Raval, Qubo Corp">
+    <title>Qubo | Fishtronaut - Official Website</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="side_padding.css">
+    <link rel="stylesheet" href="body.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <!-- Qubo logo -->
+    <div class="qubo_logo">
+      <img src="Qubo_logo.svg" alt="logo">        
+    </div>
+        <!-- Navigation bar -->
+        <div class="navbar">
+          <!-- Home navigation -->
+          <div class="home">
+            <img src="home.png" alt="home logo">
+              <a href="http://www.fishtronaut.com/" alt="home logo">Home</a>
+          </div>
+        <!-- Game navigation -->
+        <div class="game">
+            <img src="games.jpg" alt="game logo"> 
+              <a href="https://fishtrocomics.comic.studio/?lang=en" alt="game logo">Games</a>
+        </div> 
+        <!-- Video navigation -->
+        <div class="video">
+            <img src="video.png" alt="video logo">
+              <a href="https://stirr.com/tv-shows/117/fishtronaut">Videos</a>
+        </div>  
+        <!-- Activities navigation -->
+        <div class="activities">
+            <img src="activities.jpg" alt="activities logo">
+              <a href="http://www.fishtronaut.com/licensing.html">Activities</a>
+        </div>  
+        <!-- Characters navigation -->
+        <div class="characters">
+            <img src="characters.jpg" alt="characters logo">
+              <a href="http://www.fishtronaut.com/characters.html">Characters</a>
+        </div>  
+        <!-- Contact navigation -->
+        <div class="contact">
+          <img src="contact.png" alt="contact logo">
+            <a href="http://www.fishtronaut.com/contact.html">Contact</a>
+      </div> 
+      <!-- End navbar --> 
+    </div>
+    <!-- Body page -->
+    <div class="page_main">
+      <!-- Create side padding for links -->
+      <div class="padder">
+        <!-- Character links/Banner -->
+        <!-- Zeek -->
+        <div class="zeek">
+          <a href="#">          
+            <img src="zeek.png" alt="Zeek">  
+          </a>
+          <p><b>Zeek</b></p>      
+        </div>
+        <br>
+        <br>
+        <br>
+        <!-- Marina -->
+        <div class="marina">
+          <a href="#">
+            <img src="marina.png" alt="Marina">
+          </a>
+          <p><b>Marina</b></p>
+        </div>
+        <br>
+        <br>
+        <br>
+        <!-- Fishtronaut -->
+        <div class="fishtronaut">
+          <a href="#">
+            <img src="fishtronaut.png" alt="Fishtronaut">
+          </a>
+          <p><b>Fishtronaut</b></p>
+        </div>
+        <br>
+        <br>
+        <br>
+        <!-- Fishtronaut banner -->
+          <div class="banner">
+            <img src="fishtronaut_banner.gif" alt="Fishtronaut banner">
+          </div> 
+      </div>
+      <!-- End left side padding -->
+    </div>
+    <!-- Create main body padding -->
+    <div class="body_padder">
+      <!-- Video player -->
+      <video id="video1" width="600">
+        <source src="qubo_video.mp4" type="video/mp4">
+      </video>
+      <!-- Video buttons -->
+      <div class="video_buttons">
+        <button onclick="playPlay()" class="button1">Play</button>
+        <button onclick="playPause()">Pause</button>
+      </div>
+      <!-- Create animation -->
+      <div class="run_animate">
+        <img src="Qubo_logo.svg" alt="Qubo logo" width="100px" height="100px">     
+      </div>
+      <!-- Bottom padding information -->
+      <div class="bottom_padder">
+        <p>Welcome to Fishtronaut. Check out our games, videos, and activities.
+           To learn more about us, go to the characters page. For parents/guardians,
+           go to contact page to learn more information about this webpage/website.
+           Discover and experience new things and have fun :).
+        </p>      
+      </div>
+      <!-- Second fishtronaut banner -->
+      <div class="banner_2">
+        <img src="fishtronaut_banner2.jpg" alt="Fishtronaut banner 2">
+      </div>
+    </div>
+    <!-- Footer -->
+    <div class="footer">
+      <!-- Footer links -->
+      <div class="links">
+        <!-- Home -->
+        <h2><a href="http://www.fishtronaut.com/">Home &nbsp;|</a></h2>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <!-- Games -->
+        <h2><a href="https://fishtrocomics.comic.studio/?lang=en">Games &nbsp;|</a></h2>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <!-- Videos -->
+        <h2><a href="https://stirr.com/tv-shows/117/fishtronaut">Videos &nbsp;|</a></h2>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <!-- Activities -->
+        <h2><a href="http://www.fishtronaut.com/licensing.html">Activities &nbsp;|</a></h2>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <!-- Characters -->
+        <h2><a href="http://www.fishtronaut.com/characters.html">Characters &nbsp;|</a></h2>
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        &nbsp;
+        <!-- Contact -->
+        <h2><a href="http://www.fishtronaut.com/contact.html">Contact</a></h2>
+      </div>
+      <!-- Footer icon -->
+      <div class="footer_icon">
+        <img src="Qubo_logo.svg" alt="Qubo logo">
+          <!-- Copyright -->
+          <p>Qubo | Fishtronaut | &copy; Shaan Raval | 2025</p>
+          <p>All Rights Reserved</p>
+      </div>     
+      
+    </div>
+    <!-- Video button functions -->
+    <script>
+      // Create video element/id function
+        var myVideo = document.getElementById("video1");
+
+      // Play button
+        function playPlay() {
+          if (myVideo.play)
+            myVideo.play();
+        }
+
+      // Pause button
+        function playPause() {
+          if (myVideo.pause)
+            myVideo.pause();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+body {
+    background-color: rgb(59, 164, 250);
+}
+
+.qubo_logo img {
+    height: 100px;
+    cursor: pointer;
+}

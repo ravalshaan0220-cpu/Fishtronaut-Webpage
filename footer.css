@@ -1,0 +1,37 @@
+/* Footer section */
+/* Links */
+.links {
+    display: flex; /* Align links horizontally in a row */
+    margin-top: 50px;
+    margin-left: 500px;
+}
+
+h2 {
+    font-size: 30px;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+h2:hover {
+    cursor: pointer;
+}
+
+.footer > .links a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+/* Footer icon */
+.footer_icon img {
+    height: 150px;
+    margin-left: 930px;
+    margin-top: 0px;
+}
+
+/* Copyright */
+.footer_icon p {
+    text-align: center;
+    margin-left: 70px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    margin-bottom: -10px;
+}
